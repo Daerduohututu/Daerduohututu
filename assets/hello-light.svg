@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">Daerduohututu — Hello, open source.</title>
+  <desc id="desc">蓝橙配色的个人主页横幅，右侧是一只由轨道线条构成的抽象长耳兔。</desc>
+  <rect width="960" height="280" rx="22" fill="#f4f7fb"/>
+  <path d="M0 224H960M640 0V280" stroke="#d9e3ee"/>
+  <circle cx="54" cy="42" r="5" fill="#dc6c32"/>
+  <path d="M70 42H120" stroke="#d9e3ee" stroke-width="2"/>
+  <text x="48" y="127" fill="#152b46" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Daerduohututu</text>
+  <text x="51" y="181" fill="#52677f" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="31">Hello, open source.</text>
+  <text x="51" y="257" fill="#52677f" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="3">A SMALL CORNER OF GITHUB</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="800" cy="145" rx="115" ry="56" transform="rotate(-26 800 145)" stroke="#d9e3ee" stroke-width="2"/>
+    <path d="M758 121C718 52 743 25 763 51C777 69 780 90 783 110M805 108C814 44 845 26 850 56C853 78 839 103 829 120" stroke="#2166d1" stroke-width="6"/>
+    <path d="M758 121C730 137 736 185 765 198C793 212 836 199 850 171C862 148 847 124 829 120" stroke="#2166d1" stroke-width="6"/>
+    <path d="M786 168Q798 179 809 167" stroke="#dc6c32" stroke-width="4"/>
+    <path d="M704 85V101M696 93H712" stroke="#dc6c32" stroke-width="3"/>
+  </g>
+  <circle cx="776" cy="151" r="4" fill="#152b46"/>
+  <circle cx="821" cy="148" r="4" fill="#152b46"/>
+  <circle cx="891" cy="100" r="8" fill="#dc6c32"/>
+  <circle cx="707" cy="191" r="4" fill="#2166d1"/>
+</svg>
